@@ -2,7 +2,7 @@ name: Deployment
 on:
   push:
     branches:
-      - main
+      - master
       - dev
 env: # environmet variable set at the workflow level
   MONGODB_CLUSTER_ADDRESS: gha-demo # this environment variable will be available for all jobs at the workflow level
